@@ -1,5 +1,7 @@
 # prompt-placebo
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code.
+
 Which 2023-era prompt-engineering folklore (role prompts, "think step by step,"
 emotional stakes, tips, politeness, few-shot) still causally improves accuracy on
 2026 models that reason natively — and which is now placebo?
